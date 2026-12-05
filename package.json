@@ -1,0 +1,24 @@
+{
+  "name": "leonova",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Pulls Instagram DMs on a schedule and emails a daily AI-written report. Read-only: never replies to customers.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "build": "tsc",
+    "check": "node --disable-warning=ExperimentalWarning dist/cli.js check",
+    "poll": "node --disable-warning=ExperimentalWarning dist/cli.js poll",
+    "report": "node --disable-warning=ExperimentalWarning dist/cli.js report",
+    "report:preview": "node --disable-warning=ExperimentalWarning dist/cli.js report --preview",
+    "refresh-token": "node --disable-warning=ExperimentalWarning dist/cli.js refresh-token",
+    "test-email": "node --disable-warning=ExperimentalWarning dist/cli.js test-email",
+    "start": "node --disable-warning=ExperimentalWarning dist/cli.js start"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.6.0"
+  }
+}

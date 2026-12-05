@@ -155,3 +155,7 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# Leonova runtime data (SQLite DB with customer messages) - never commit
+data/
+report-preview*.html

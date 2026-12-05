@@ -1,0 +1,10 @@
+services:
+  leonova:
+    build: .
+    container_name: leonova
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      DATA_DIR: /app/data
+    volumes:
+      - ./data:/app/data
